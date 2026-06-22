@@ -1,0 +1,15 @@
+2026-06-22 14:45:27,275 - INFO - ETL pipeline started.
+2026-06-22 14:45:27,856 - INFO - Successfully extracted weather data for New York.
+2026-06-22 14:45:27,869 - INFO - Successfully transformed weather data.
+2026-06-22 14:45:27,896 - INFO - Successfully loaded data into database.
+2026-06-22 14:45:27,896 - INFO - ETL pipeline completed.
+2026-06-22 14:48:30,013 - INFO - ETL pipeline started.
+2026-06-22 14:48:30,523 - INFO - Successfully extracted weather data for New York.
+2026-06-22 14:48:30,528 - INFO - Successfully transformed weather data.
+2026-06-22 14:48:30,544 - INFO - Successfully loaded data into database.
+2026-06-22 14:48:30,545 - INFO - ETL pipeline completed.
+2026-06-22 14:50:27,899 - INFO - ETL pipeline started.
+2026-06-22 14:50:28,401 - INFO - Successfully extracted weather data for New Delhi.
+2026-06-22 14:50:28,405 - INFO - Successfully transformed weather data.
+2026-06-22 14:50:28,419 - INFO - Successfully loaded data into database.
+2026-06-22 14:50:28,419 - INFO - ETL pipeline completed.
